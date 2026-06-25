@@ -6,7 +6,7 @@ app = Flask(__name__)
 app.json.ensure_ascii = False
 
 
-#アプリ起動時にDBを初期化
+#アプリ起動時にDBを初期化---練習のためコメント追加（テスト）
 init_db()
 
 @app.route("/")
