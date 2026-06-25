@@ -30,7 +30,7 @@ async function fetchMemos() {
 
   if (memos.length === 0) {
     memoList.innerHTML =
-      '<p class="empty-message">めもがまだありません。上のフォームから作成してみましょう。</p>';
+      '<p class="empty-message">メモがまだありません。上のフォームから作成してみましょう。</p>';
     return;
   }
 
